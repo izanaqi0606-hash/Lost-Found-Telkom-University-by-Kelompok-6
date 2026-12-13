@@ -127,3 +127,5 @@ php artisan migrate:fresh --seed
 | Tampilan polos tanpa CSS | `npm install` lalu `npm run build` |
 | Foto tidak muncul | `php artisan storage:link` |
 | Gagal terhubung ke database | Nyalakan MySQL di XAMPP dan periksa `.env` |
+
+Dikembangkan dengan bantuan Claude (AI).
