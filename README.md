@@ -128,4 +128,3 @@ php artisan migrate:fresh --seed
 | Foto tidak muncul | `php artisan storage:link` |
 | Gagal terhubung ke database | Nyalakan MySQL di XAMPP dan periksa `.env` |
 
-Dikembangkan dengan bantuan Claude (AI).
